@@ -29,6 +29,8 @@ The LLM never picks the team; retrieval does. That is deliberate: the decision i
 
 Overall **97.1%**. Auto-routing only confidence >= 4 handles 93% of tickets at 99.5% accuracy and sends the rest to a human. Confidence is meaningful: it tracks real accuracy.
 
+Web demo: `python app.py` (deployed with gunicorn on Render).
+
 Reproduce: `python scripts/evaluate.py`. Tests: `python -m unittest discover -s tests`.
 
 ## Honest limitations
